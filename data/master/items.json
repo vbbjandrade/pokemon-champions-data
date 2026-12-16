@@ -544,6 +544,14 @@
       "smogon/pokemon-showdown"
     ]
   },
+  "blackaugurite": {
+    "name": "Black Augurite",
+    "desc": null,
+    "shortDesc": "Evolves Scyther into Kleavor when used.",
+    "sources": [
+      "smogon/pokemon-showdown"
+    ]
+  },
   "blackbelt": {
     "name": "Black Belt",
     "desc": null,
@@ -579,6 +587,14 @@
         "basePower": 30
       }
     },
+    "sources": [
+      "smogon/pokemon-showdown"
+    ]
+  },
+  "blankplate": {
+    "name": "Blank Plate",
+    "desc": null,
+    "shortDesc": "Changes Arceus to the Normal type when used in Legends: Arceus.",
     "sources": [
       "smogon/pokemon-showdown"
     ]
@@ -2643,7 +2659,8 @@
     "shortDesc": "If held by a Greninja, this item allows it to Mega Evolve in battle.",
     "flags": {
       "megaStone": {
-        "Greninja": "Greninja-Mega"
+        "Greninja": "Greninja-Mega",
+        "Greninja-Bond": "Greninja-Mega"
       },
       "itemUser": [
         "Greninja"
@@ -3359,6 +3376,14 @@
         "basePower": 10
       }
     },
+    "sources": [
+      "smogon/pokemon-showdown"
+    ]
+  },
+  "legendplate": {
+    "name": "Legend Plate",
+    "desc": "When used on Arceus in Legends: Arceus, changes it to the Normal type. When Arceus uses Judgment, Arceus and the move change to a type that is most effective against the target.",
+    "shortDesc": "In Legends: Arceus, Arceus's Judgment changes type to be supereffective.",
     "sources": [
       "smogon/pokemon-showdown"
     ]
@@ -4469,6 +4494,14 @@
         "type": "Psychic"
       }
     },
+    "sources": [
+      "smogon/pokemon-showdown"
+    ]
+  },
+  "peatblock": {
+    "name": "Peat Block",
+    "desc": null,
+    "shortDesc": "Evolves Ursaring into Ursaluna when used during a full moon.",
     "sources": [
       "smogon/pokemon-showdown"
     ]

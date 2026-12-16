@@ -14,7 +14,8 @@ body:
       label: Target Regulation
       description: In which regulation does this discrepancy occur?
       options:
-        - "Reg M-C (championsregmc - Current)"
+        - "Reg M-D (championsregmd)"
+        - "Reg M-C (championsregmc)"
         - "Reg M-B (championsregmb)"
         - "Reg M-A (championsregma)"
         - "Baseline Game Mechanics (data/mechanics/)"

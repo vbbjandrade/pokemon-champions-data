@@ -1,7 +1,7 @@
 /**
  * AUTO-GENERATED — DO NOT EDIT MANUALLY
  * Synced from: https://raw.githubusercontent.com/smogon/pokemon-showdown/master/sim/dex-abilities.ts
- * Synced at:   Mon, 21 Sep 2026 03:06:39 UTC
+ * Synced at:   Wed, 16 Dec 2026 20:20:23 UTC
  * Branch:      master
  *
  * Runtime-only Showdown types (Battle, Pokemon, Side, etc.) and all import

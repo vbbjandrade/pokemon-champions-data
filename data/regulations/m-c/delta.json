@@ -864,6 +864,14 @@
           "smogon/pokemon-showdown"
         ]
       },
+      "spiritomb": {
+        "moves": {
+          "psychup": false
+        },
+        "sources": [
+          "smogon/pokemon-showdown"
+        ]
+      },
       "garchompmegaz": {
         "moves": {
           "aerialace": true,

@@ -41,6 +41,18 @@ export interface RegulationDefinition {
  * base in this repository.
 */
 export const REGULATIONS: RegulationDefinition[] = [
+	  {
+    id: 'm-d',
+    name: 'Reg M-D',
+		gameVersion: '~1.3.0',
+		releaseDate: '2026-12-01',
+    previousRegulationId: 'm-c',
+    showdown: {
+      ref: 'master',
+      sourceModId: 'champions',
+      historyUrl: 'https://github.com/smogon/pokemon-showdown/commits/master/data/mods/champions',
+    },
+  },
   {
     id: 'm-c',
     name: 'Reg M-C',
@@ -48,8 +60,8 @@ export const REGULATIONS: RegulationDefinition[] = [
 		releaseDate: '2026-09-09',
     previousRegulationId: 'm-b',
     showdown: {
-      ref: 'master',
-      sourceModId: 'champions',
+      ref: '2a14104ce13c65121171d9fa2e6f8e527a741e93',
+			sourceModId: 'champions',
       historyUrl: 'https://github.com/smogon/pokemon-showdown/commits/master/data/mods/champions',
     },
   },

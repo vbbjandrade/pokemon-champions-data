@@ -1,7 +1,7 @@
 /**
  * AUTO-GENERATED — DO NOT EDIT MANUALLY
  * Synced from: https://raw.githubusercontent.com/smogon/pokemon-showdown/master/sim/dex-moves.ts
- * Synced at:   Mon, 21 Sep 2026 03:06:39 UTC
+ * Synced at:   Wed, 16 Dec 2026 20:20:23 UTC
  * Branch:      master
  *
  * Runtime-only Showdown types (Battle, Pokemon, Side, etc.) and all import
@@ -180,6 +180,9 @@ export interface MoveData extends EffectData, MoveEventMethods, HitEffect {
 	contestType?: string;
 	noPPBoosts?: boolean;
 
+	status?: string;
+	weather?: string;
+
 	// Z-move data
 	// -----------
 	/**
@@ -295,10 +298,6 @@ export interface MoveData extends EffectData, MoveEventMethods, HitEffect {
 
 export type ModdedMoveData = (MoveData | Partial<Omit<MoveData, 'name'>> & {
 	inherit: true,
-	igniteBoosted?: boolean,
-	settleBoosted?: boolean,
-	bodyofwaterBoosted?: boolean,
-	longWhipBoost?: boolean,
 	gen?: number,
 	condition?: ModdedConditionData,
 }) & ModdedEffectText;

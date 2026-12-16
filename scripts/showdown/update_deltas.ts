@@ -25,7 +25,7 @@ import {
 	type LearnsetDelta,
 } from '../../utils/showdown_parser.ts';
 import { getRegulation, REGULATIONS, type RegulationDefinition } from '../../utils/regulations.ts';
-import { DATA_MASTER_DIR, DATA_REGULATIONS_DIR, SOURCES_MASTER_DIR, SOURCES_REGULATIONS_DIR } from '../../utils/directories.ts';
+import { DATA_MASTER_DIR, DATA_REGULATIONS_DIR, SOURCES_DIR } from '../../utils/directories.ts';
 import { writeJson } from '../../utils/helpers.ts';
 import { SHOWDOWN_SOURCE } from '../../utils/constants.ts';
 
@@ -48,7 +48,13 @@ const LEARNSET_FALLBACKS: Record<string, string> = {
 	meowsticmmega: 'meowstic',
 	squawkabillyblue: 'squawkabilly',
 	squawkabillyyellow: 'squawkabilly',
-	squawkabillywhite: 'squawkabilly'
+	squawkabillywhite: 'squawkabilly',
+	tatsugiridroopy: 'tatsugiri',
+	tatsugiridroopymega: 'tatsugiri',
+	tatsugiricurly: 'tatsugiri',
+	tatsugiricurlymega: 'tatsugiri',
+	tatsugiristretchy: 'tatsugiri',
+	tatsugiristretchymega: 'tatsugiri',
 };
 const SHOWDOWN_ALIASES: Record<string, string> = { 
 	meowsticmmega: 'Mega Meowstic', 
@@ -259,7 +265,7 @@ function resolveItems(master: Record<string, RepoItem>, mods: ReturnType<typeof 
 }
 
 function parentSnapshotDir(id: string): string {
-  return join(SOURCES_REGULATIONS_DIR, id, '_parent');
+  return join(SOURCES_DIR, id, '_parent');
 }
 
 function hasParentSnapshot(id: string): boolean {
@@ -267,7 +273,7 @@ function hasParentSnapshot(id: string): boolean {
 }
 
 async function loadModDir(modId: string, parent?: true) {
-	const MOD_DIR = join(SOURCES_REGULATIONS_DIR, modId, parent ? "_parent" : '');
+	const MOD_DIR = join(SOURCES_DIR, modId, parent ? "_parent" : '');
 
   const [
 		{ FormatsData }, 
@@ -308,11 +314,11 @@ async function importMod(regulation: RegulationDefinition) {
 				{ Items },
 				{ Abilities }
 			] = await Promise.all([
-        import('@sources/master/formats-data-main.ts'),
-        import('@sources/master/learnsets-main.ts'),
-				import('@sources/master/moves-main.ts'),
-        import('@sources/master/items-main.ts'),
-				import('@sources/master/abilities-main.ts'),
+        import('@sources/formats-data-main.ts'),
+        import('@sources/learnsets-main.ts'),
+				import('@sources/moves-main.ts'),
+        import('@sources/items-main.ts'),
+				import('@sources/abilities-main.ts'),
       ]);
       return { 
 				formatsData: FormatsData, 
@@ -506,7 +512,7 @@ async function main(): Promise<void> {
   const dryRun = Boolean(values['dry-run']);
 
   for (const file of MASTER_FILES) {
-		if (!existsSync(join(SOURCES_MASTER_DIR, file))) {
+		if (!existsSync(join(SOURCES_DIR, file))) {
 			throw new Error(`Missing data/sources/master/${file}. Run bun run fetch-sd --base first.`);
 		}
 	}
@@ -514,9 +520,9 @@ async function main(): Promise<void> {
   const regulationMap = new Map(REGULATIONS.map((entry) => [entry.id, entry]));
 
 	Object.entries(regulationMap).forEach(([id, regulation]) => {
-		for (const file of MOD_FILES) if (!existsSync(join(SOURCES_REGULATIONS_DIR, id, file))) throw new Error(`Missing ${SOURCES_REGULATIONS_DIR}/${id}/${file}. Run bun run fetch-sd first.`);
+		for (const file of MOD_FILES) if (!existsSync(join(SOURCES_DIR, id, file))) throw new Error(`Missing ${SOURCES_DIR}/${id}/${file}. Run bun run fetch-sd first.`);
     if (regulation.showdown.sourceModId !== 'champions' && !hasParentSnapshot(id)) {
-      throw new Error(`Missing contemporaneous parent snapshot at ${SOURCES_REGULATIONS_DIR}/${id}/_parent/. Run bun run fetch-sd so archived mods do not inherit the live Champions folder.`);
+      throw new Error(`Missing contemporaneous parent snapshot at ${SOURCES_DIR}/${id}/_parent/. Run bun run fetch-sd so archived mods do not inherit the live Champions folder.`);
     }
 	})
 
@@ -529,13 +535,13 @@ async function main(): Promise<void> {
 		{ Abilities: rawAbilities }, 
 		{ AbilitiesText }
 	] = await Promise.all([
-    import('@sources/master/pokedex.ts'), 
-		import('@sources/master/moves-main.ts'), 
-		import('@sources/master/moves-text.ts'), 
-		import('@sources/master/items-main.ts'), 
-		import('@sources/master/items-text.ts'), 
-		import('@sources/master/abilities-main.ts'), 
-		import('@sources/master/abilities-text.ts'),
+    import('@sources/pokedex.ts'), 
+		import('@sources/moves-main.ts'), 
+		import('@sources/moves-text.ts'), 
+		import('@sources/items-main.ts'), 
+		import('@sources/items-text.ts'), 
+		import('@sources/abilities-main.ts'), 
+		import('@sources/abilities-text.ts'),
   ]);
 
   const masterAbilityIds = new Map<string, string>();

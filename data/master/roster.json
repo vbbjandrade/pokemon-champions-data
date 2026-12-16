@@ -16669,8 +16669,7 @@
     ],
     "form": "Mega",
     "abilities": {
-      "0": "flashfire",
-      "H": "flamebody"
+      "0": "watercompaction"
     },
     "weightKg": 570,
     "requiredItem": "Heatranite",
@@ -37569,8 +37568,7 @@
     ],
     "form": "Curly-Mega",
     "abilities": {
-      "0": "commander",
-      "H": "stormdrain"
+      "0": "specialorder"
     },
     "weightKg": 24,
     "requiredItem": "Tatsugirinite",
@@ -37633,8 +37631,7 @@
     ],
     "form": "Droopy-Mega",
     "abilities": {
-      "0": "commander",
-      "H": "stormdrain"
+      "0": "specialorder"
     },
     "weightKg": 24,
     "requiredItem": "Tatsugirinite",
@@ -37697,8 +37694,7 @@
     ],
     "form": "Stretchy-Mega",
     "abilities": {
-      "0": "commander",
-      "H": "stormdrain"
+      "0": "specialorder"
     },
     "weightKg": 24,
     "requiredItem": "Tatsugirinite",

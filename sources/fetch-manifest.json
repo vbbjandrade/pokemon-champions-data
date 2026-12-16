@@ -1,0 +1,69 @@
+{
+  "showdownRepo": "smogon/pokemon-showdown",
+  "baseRef": "master",
+  "fetchedAt": "2026-12-16T20:20:32.178Z",
+  "targetRegulation": "m-d",
+  "baseFetched": false,
+  "regulations": [
+    {
+      "id": "m-d",
+      "name": "Reg M-D",
+      "sourceModId": "champions",
+      "ref": "master",
+      "historyUrl": "https://github.com/smogon/pokemon-showdown/commits/master/data/mods/champions"
+    },
+    {
+      "id": "m-c",
+      "name": "Reg M-C",
+      "sourceModId": "champions",
+      "ref": "2a14104ce13c65121171d9fa2e6f8e527a741e93",
+      "historyUrl": "https://github.com/smogon/pokemon-showdown/commits/master/data/mods/champions"
+    },
+    {
+      "id": "m-b",
+      "name": "Reg M-B",
+      "sourceModId": "championsregmb",
+      "ref": "master",
+      "historyUrl": "https://github.com/smogon/pokemon-showdown/commits/master/data/mods/championsregmb"
+    },
+    {
+      "id": "m-a",
+      "name": "Reg M-A",
+      "sourceModId": "championsregma",
+      "ref": "10f47c9de12a9eb15cc3db0fab9105a1d1f7149b",
+      "historyUrl": "https://github.com/smogon/pokemon-showdown/commits/master/data/mods/championsregma"
+    }
+  ],
+  "files": [
+    "sources\\m-d\\formats-data.ts",
+    "sources\\m-d\\learnsets.ts",
+    "sources\\m-d\\items.ts",
+    "sources\\m-d\\moves.ts",
+    "sources\\m-d\\abilities.ts",
+    "sources\\m-c\\formats-data.ts",
+    "sources\\m-c\\learnsets.ts",
+    "sources\\m-c\\items.ts",
+    "sources\\m-c\\moves.ts",
+    "sources\\m-c\\abilities.ts",
+    "sources\\m-b\\formats-data.ts",
+    "sources\\m-b\\learnsets.ts",
+    "sources\\m-b\\items.ts",
+    "sources\\m-b\\moves.ts",
+    "sources\\m-b\\abilities.ts",
+    "sources\\m-b\\_parent\\formats-data.ts",
+    "sources\\m-b\\_parent\\learnsets.ts",
+    "sources\\m-b\\_parent\\items.ts",
+    "sources\\m-b\\_parent\\moves.ts",
+    "sources\\m-b\\_parent\\abilities.ts",
+    "sources\\m-a\\formats-data.ts",
+    "sources\\m-a\\learnsets.ts",
+    "sources\\m-a\\items.ts",
+    "sources\\m-a\\moves.ts",
+    "sources\\m-a\\abilities.ts",
+    "sources\\m-a\\_parent\\formats-data.ts",
+    "sources\\m-a\\_parent\\learnsets.ts",
+    "sources\\m-a\\_parent\\items.ts",
+    "sources\\m-a\\_parent\\moves.ts",
+    "sources\\m-a\\_parent\\abilities.ts"
+  ]
+}

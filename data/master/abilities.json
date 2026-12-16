@@ -327,7 +327,7 @@
   },
   "commander": {
     "name": "Commander",
-    "desc": "If this Pokemon is a Tatsugiri and a Dondozo is an active ally, this Pokemon goes into the Dondozo's mouth. The Dondozo has its Attack, Special Attack, Speed, Defense, and Special Defense raised by 2 stages. During the effect, the Dondozo cannot be switched out, this Pokemon cannot select an action, and attacks targeted at this Pokemon will be avoided but it will still take indirect damage. If this Pokemon faints during the effect, a Pokemon can be switched in as a replacement but the Dondozo remains unable to be switched out. If the Dondozo faints during the effect, this Pokemon regains the ability to select an action.",
+    "desc": "If this Pokemon is a Tatsugiri and a Dondozo is an active ally, this Pokemon goes into the Dondozo's mouth. The Dondozo has its Attack, Special Attack, Speed, Defense, and Special Defense raised by 2 stages. During the effect, the Dondozo cannot be switched out, this Pokemon cannot select an action, and attacks targeted at this Pokemon will be redirected to the Dondozo, but it will still take indirect damage. If this Pokemon faints during the effect, a Pokemon can be switched in as a replacement but the Dondozo remains unable to be switched out. If the Dondozo faints during the effect, this Pokemon regains the ability to select an action.",
     "shortDesc": "If ally is Dondozo: this Pokemon cannot act or be hit, +2 to all Dondozo's stats.",
     "flags": {
       "failroleplay": 1,
@@ -627,7 +627,7 @@
   "embodyaspectcornerstone": {
     "name": "Embody Aspect (Cornerstone)",
     "desc": null,
-    "shortDesc": "On switch-in, this Pokemon's Defense is raised by 1 stage.",
+    "shortDesc": "Terastallized Cornerstone Mask Ogerpon: On switch-in, Defense is raised by 1 stage.",
     "flags": {
       "failroleplay": 1,
       "noreceiver": 1,
@@ -643,7 +643,7 @@
   "embodyaspecthearthflame": {
     "name": "Embody Aspect (Hearthflame)",
     "desc": null,
-    "shortDesc": "On switch-in, this Pokemon's Attack is raised by 1 stage.",
+    "shortDesc": "Terastallized Hearthflame Mask Ogerpon: On switch-in, Attack is raised by 1 stage.",
     "flags": {
       "failroleplay": 1,
       "noreceiver": 1,
@@ -659,7 +659,7 @@
   "embodyaspectteal": {
     "name": "Embody Aspect (Teal)",
     "desc": null,
-    "shortDesc": "On switch-in, this Pokemon's Speed is raised by 1 stage.",
+    "shortDesc": "Terastallized Teal Mask Ogerpon: On switch-in, Speed is raised by 1 stage.",
     "flags": {
       "failroleplay": 1,
       "noreceiver": 1,
@@ -675,7 +675,7 @@
   "embodyaspectwellspring": {
     "name": "Embody Aspect (Wellspring)",
     "desc": null,
-    "shortDesc": "On switch-in, this Pokemon's Special Defense is raised by 1 stage.",
+    "shortDesc": "Terastallized Wellspring Mask Ogerpon: On switch-in, Special Defense is raised by 1 stage.",
     "flags": {
       "failroleplay": 1,
       "noreceiver": 1,
@@ -2384,6 +2384,14 @@
       "smogon/pokemon-showdown"
     ]
   },
+  "specialorder": {
+    "name": "Special Order",
+    "desc": null,
+    "shortDesc": "On switch-in, this Pokemon's Sp. Atk is raised by 1 stage.",
+    "sources": [
+      "smogon/pokemon-showdown"
+    ]
+  },
   "speedboost": {
     "name": "Speed Boost",
     "desc": "This Pokemon's Speed is raised by 1 stage at the end of each full turn it has been on the field.",
@@ -2418,8 +2426,8 @@
   },
   "stalwart": {
     "name": "Stalwart",
-    "desc": null,
-    "shortDesc": "This Pokemon's moves cannot be redirected to a different target by any effect.",
+    "desc": "This Pokemon's moves ignore substitutes and cannot be redirected to a different target by any effect.",
+    "shortDesc": "This Pokemon's moves ignore substitutes and cannot be redirected by any effect.",
     "sources": [
       "smogon/pokemon-showdown"
     ]
@@ -2781,8 +2789,8 @@
   },
   "toxicboost": {
     "name": "Toxic Boost",
-    "desc": "While this Pokemon is poisoned, the power of its physical attacks is multiplied by 1.5.",
-    "shortDesc": "While this Pokemon is poisoned, its physical attacks have 1.5× power.",
+    "desc": "While this Pokemon is poisoned, the power of its physical attacks is multiplied by 2.",
+    "shortDesc": "While this Pokemon is poisoned, its physical attacks have 2× power.",
     "sources": [
       "smogon/pokemon-showdown"
     ]
